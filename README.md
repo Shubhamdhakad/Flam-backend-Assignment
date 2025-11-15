@@ -286,9 +286,9 @@ queuectl/
 └── queuectl.db             # SQLite database (created automatically)
 ```
 
-## 🎬 Demo Video
 
-**[Demo Video Link]** - *Upload your demo video to Google Drive and replace this with the actual link*
+
+
 
 The demo video shows:
 - Complete CLI functionality walkthrough
